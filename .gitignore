@@ -1,0 +1,10 @@
+sim/target/
+web/node_modules/
+web/dist/
+web/src/pkg/
+.DS_Store
+web/src-tauri/target/
+web/src-tauri/gen/
+.playwright-mcp/
+web/.playwright-mcp/
+*.log
